@@ -1,4 +1,4 @@
-package com.app.bot.dto;
+package com.app.bot.dto.telegram;
 
 public record InlineKeyboardButton(
         String text,

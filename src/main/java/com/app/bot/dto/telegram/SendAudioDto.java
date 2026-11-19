@@ -1,4 +1,4 @@
-package com.app.bot.dto;
+package com.app.bot.dto.telegram;
 
 public record SendAudioDto(
         Long chat_id,

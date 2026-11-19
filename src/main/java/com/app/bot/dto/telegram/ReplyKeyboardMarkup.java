@@ -1,4 +1,4 @@
-package com.app.bot.dto;
+package com.app.bot.dto.telegram;
 
 import java.util.List;
 
