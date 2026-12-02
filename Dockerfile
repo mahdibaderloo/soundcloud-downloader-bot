@@ -17,7 +17,8 @@ FROM eclipse-temurin:25-jre-alpine
 
 WORKDIR /app
 
-RUN apk add --no-cache python3 py3-pip ffmpeg && pip install --no-cache-dir --break-system-packages yt-dlp
+RUN apk add --no-cache python3 py3-pip ffmpeg \
+    && pip install --no-cache-dir --break-system-packages yt-dlp
 
 COPY --from=build /app/target/*.jar app.jar
 
