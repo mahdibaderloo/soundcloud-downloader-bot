@@ -1,5 +1,8 @@
 package com.app.bot.dto.telegram;
 
+import com.fasterxml.jackson.annotation.JsonInclude;
+
+@JsonInclude(JsonInclude.Include.NON_NULL)
 public record SendMessageDto(
         Long chat_id,
         String text,
